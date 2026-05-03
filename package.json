@@ -1,0 +1,70 @@
+{
+  "name": "log-sage",
+  "version": "0.1.0",
+  "description": "AI-powered observability for TypeScript — wraps your logger and explains errors in plain English using LLMs",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "jest",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "logging",
+    "observability",
+    "llm",
+    "ai",
+    "grafana",
+    "error-analysis",
+    "typescript",
+    "ollama",
+    "pino",
+    "winston"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/log-sage.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/log-sage#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/log-sage/issues"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "peerDependencies": {
+    "winston": ">=3.0.0",
+    "pino": ">=8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "winston": { "optional": true },
+    "pino": { "optional": true }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
